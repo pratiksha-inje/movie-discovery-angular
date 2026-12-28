@@ -1,0 +1,10 @@
+<h2>{{ genre | titlecase }} Movies</h2>
+
+<div class="grid">
+  <app-movie-card
+    *ngFor="let m of movies"
+    [movie]="m">
+  </app-movie-card>
+</div>
+
+<button (click)="loadMore()">Load More</button>

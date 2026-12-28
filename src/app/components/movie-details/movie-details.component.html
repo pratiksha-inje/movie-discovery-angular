@@ -1,0 +1,22 @@
+
+<nav class="breadcrumb">
+  <a routerLink="/home">Home</a> /
+  <span>{{ movie?.Title }}</span>
+</nav>
+
+<div *ngIf="movie">
+  <h2>{{ movie.Title }} ({{ movie.Year }})</h2>
+
+  <img [src]="movie.Poster" width="200" />
+
+  <p>{{ movie.Plot }}</p>
+
+  <p><b>Runtime:</b> {{ movie.Runtime | runtime }}</p>
+  <p><b>Genre:</b> {{ movie.Genre }}</p>
+  <p><b>Director:</b> {{ movie.Director }}</p>
+  <p><b>Actors:</b> {{ movie.Actors }}</p>
+
+<button (click)="addToFavorites()">Add to Favorites</button>
+</div>
+
+<div *ngIf="error">{{ error }}</div>

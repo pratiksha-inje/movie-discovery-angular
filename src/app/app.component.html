@@ -1,0 +1,14 @@
+<nav style="padding: 10px; background: #111; color: white;">
+<a routerLink="/home">Home</a>
+<div>  <a routerLink="/search">Search</a>
+</div>
+  <a routerLink="/favorites">Favorites</a>
+  <span style="margin-left: 20px;">
+    <input #query (keyup.enter)="goSearch(query.value)" type="text" placeholder="Search movies..." />
+    <button (click)="clearSearch(query)">Clear</button>
+  </span>
+</nav>
+
+<hr />
+
+<router-outlet></router-outlet>

@@ -1,0 +1,26 @@
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-bar input {
+  width: 260px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.search-bar button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #e50914;
+  color: white;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #f6121d;
+}

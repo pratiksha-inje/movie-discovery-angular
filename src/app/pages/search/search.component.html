@@ -1,0 +1,13 @@
+<input
+  type="text"
+  placeholder="Search movies..."
+  [formControl]="searchControl"
+/>
+
+<app-movie-list [movies]="movies"></app-movie-list>
+
+<div *ngIf="movies.length">
+  <button (click)="prev()" [disabled]="page === 1">Prev</button>
+  <span> Page {{ page }} </span>
+  <button (click)="next()" [disabled]="page * 10 >= totalResults">Next</button>
+</div>

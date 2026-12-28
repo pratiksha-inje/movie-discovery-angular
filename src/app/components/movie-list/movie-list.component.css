@@ -1,0 +1,20 @@
+.row-scroll {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 12px 0;
+  scroll-behavior: smooth;
+}
+
+.row-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.row-scroll::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}

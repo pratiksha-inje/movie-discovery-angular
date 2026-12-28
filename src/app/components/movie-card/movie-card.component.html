@@ -1,0 +1,8 @@
+<div class="movie-card" [routerLink]="['/movie', movie.imdbID]">
+  <img
+    [lazyLoad]="movie.Poster !== 'N/A' ? movie.Poster : 'assets/no-image.png'"
+    alt="{{ movie.Title }}"
+  />
+  <h4>{{ movie.Title }}</h4>
+  <p>{{ movie.Year }}</p>
+</div>
